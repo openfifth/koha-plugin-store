@@ -56,3 +56,7 @@ common pitfalls.
 - [DEPLOYMENT.md](DEPLOYMENT.md) — running the store in production
 - [docs/CERTIFICATION.md](docs/CERTIFICATION.md) — the automated check pipeline and publish signing
 - [CONTRIBUTING.md](CONTRIBUTING.md) — workflow, testing, code conventions
+
+## Licence
+
+Licensed under the GNU Affero General Public License v3.0 or later (`AGPL-3.0-or-later`). See [LICENSE](LICENSE).
